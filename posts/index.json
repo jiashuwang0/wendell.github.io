@@ -1,5 +1,42 @@
 [
   {
+    "slug": "building-effective-agents-bilingual",
+    "title": "构建有效 Agent：Anthropic 中英对照阅读笔记",
+    "date": "2026-10-03",
+    "tags": [
+      "AI",
+      "Agent",
+      "阅读笔记"
+    ],
+    "summary": "按主题中英对照梳理 Anthropic 的 Agent 架构与工作流模式。",
+    "readingTime": 8
+  },
+  {
+    "slug": "practical-guide-building-agents-bilingual",
+    "title": "构建 Agent 实用指南：OpenAI 中英对照阅读笔记",
+    "date": "2026-10-03",
+    "tags": [
+      "AI",
+      "Agent",
+      "阅读笔记"
+    ],
+    "summary": "中英对照梳理 Agent 的模型、工具、编排、护栏与人工接管。",
+    "readingTime": 8
+  },
+  {
+    "slug": "function-calling-bilingual",
+    "title": "Function Calling：OpenAI API 中英对照阅读笔记",
+    "date": "2026-10-03",
+    "tags": [
+      "AI",
+      "API",
+      "工具调用",
+      "阅读笔记"
+    ],
+    "summary": "中英对照梳理函数调用流程、Schema、严格模式与流式处理。",
+    "readingTime": 7
+  },
+  {
     "slug": "wealth-productivity-and-ownership",
     "title": "财富会被时代淘汰吗？",
     "date": "2026-07-20",
