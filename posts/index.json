@@ -37,6 +37,32 @@
     "readingTime": 7
   },
   {
+    "slug": "gemini-function-calling-bilingual",
+    "title": "Gemini API 函数调用：中英对照阅读笔记",
+    "date": "2026-10-03",
+    "tags": [
+      "AI",
+      "API",
+      "工具调用",
+      "阅读笔记"
+    ],
+    "summary": "中英对照梳理 Gemini 函数调用流程、模式与组合工具。",
+    "readingTime": 6
+  },
+  {
+    "slug": "claude-tool-use-bilingual",
+    "title": "Claude 工具调用：中英对照阅读笔记",
+    "date": "2026-10-03",
+    "tags": [
+      "AI",
+      "API",
+      "工具调用",
+      "阅读笔记"
+    ],
+    "summary": "中英对照梳理 Claude 客户端与服务端工具的调用流程。",
+    "readingTime": 6
+  },
+  {
     "slug": "wealth-productivity-and-ownership",
     "title": "财富会被时代淘汰吗？",
     "date": "2026-07-20",
